@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Marcelo Rodrigues Motta — Certificações & Formação</title>
+<meta name="description" content="Avaliação imobiliária, perícia judicial e consultoria. Laudos técnicos, PTAM, perícias e consultoria estratégica."/>
+<meta name="author" content="Marcelo Rodrigues Motta" />
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+<style>
+:root{
+    --brand: hsl(229,34%,26%);
+    --brand-600: hsl(229,34%,20%);
+    --muted: #6b7280;
+    --bg: #f5f7fb;
+    --card-bg: #ffffff;
+    --shadow: 0 8px 30px rgba(16,24,40,0.08);
+    --radius: 12px;
+    --maxw: 1100px;
+    --accent-contrast: #fff;
+    --gap: 24px;
+    --cta-color: #081240; /* azul escuro */
+    --icon-color: #6b7280; /* ícones cinza claro */
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+    font-family: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    color:#111827;
+    background:var(--bg);
+    -webkit-font-smoothing:antialiased;
+    -moz-osx-font-smoothing:grayscale;
+    line-height:1.5;
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;height:auto;display:block}
+.container{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+
+/* Header */
+header{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    background:rgba(255,255,255,0.95);
+    backdrop-filter: blur(6px);
+    box-shadow:0 1px 0 rgba(16,24,40,0.04);
+    z-index:1100;
+}
+.navrow{
+    display:flex;align-items:center;justify-content:center;
+    padding:14px 20px;max-width:var(--maxw);margin:0 auto;
+}
+.brand{display:flex;align-items:center;gap:12px; margin-right:auto;}
+.logo-mark{
+    width:54px;height:54px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#6b7dd1);
+    display:inline-flex;align-items:center;justify-content:center;color:var(--accent-contrast);font-weight:700;font-size:18px;
+}
+.brand h1{font-size:1rem;color:var(--brand);font-weight:700}
+.brand .small{font-size:0.8rem;color:#6b7280}
+nav ul{display:flex;gap:18px;align-items:center}
+nav li{list-style:none}
+nav a{color:#374151;padding:8px 10px;border-radius:8px;font-weight:600;opacity:0.95}
+nav a:hover{background:rgba(99,102,241,0.06);color:var(--brand)}
+.cta-btn{background:var(--brand);color:#fff;padding:10px 16px;border-radius:10px;font-weight:700;box-shadow:0 6px 18px rgba(37,99,235,0.08)}
+.cta-btn:hover{background:var(--brand-600)}
+
+/* Hero */
+.hero{
+    padding:150px 0 60px;
+    text-align:center;
+    position: relative;
+}
+.hero-img-wrapper {  
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    position: relative;
+}
+.hero-img-wrapper img{
+    width:100%; height:auto; display:block;
+}
+.hero-banner-text {
+    position: absolute;
+    top: 28%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1100px, 90%);
+    text-align: center;
+}
+.hero-banner-text h1{
+    margin:0;
+    color: var(--brand);
+    font-size: clamp(1.2rem, 2vw + 0.5rem, 2rem);
+    font-weight:500;
+    line-height:1.1;
+}
+.hero-banner-text p{
+    margin-top:10px;
+    color: var(--brand);
+    font-weight:400;
+    font-size: clamp(1rem, 2vw + 0.7rem, 1.6rem);
+}
+.credito {
+    position: absolute;
+    right: 16px;
+    bottom: 12px;
+    font-size: 0.8rem;
+    color: #fff;
+    background: rgba(0,0,0,0.4);
+    padding: 4px 8px;
+    border-radius: 6px;
+}
+.hero .inner{max-width:1100px;margin:40px auto 0;display:flex;gap:32px;align-items:center;flex-wrap:wrap;padding:20px; justify-content:center;}
+.hero-left{flex:1 1 520px}
+.kicker{display:inline-block;background:rgba(255,255,255,0.12);padding:8px 12px;border-radius:999px;font-weight:700;margin-bottom:18px}
+.hero h2{font-size:2.4rem;line-height:1.05;margin-bottom:14px;font-weight:800;color:var(--brand)}
+.hero p{font-size:1.05rem;color:#374151;max-width:760px;margin:0 auto}
+.hero-ctas{margin-top:22px;display:flex;gap:14px;flex-wrap:wrap;justify-content:center}
+.hero .ghost{background:rgba(255,255,255,0.12);color:var(--brand);padding:12px 18px;border-radius:10px;font-weight:700}
+.hero-figure{flex:0 0 360px;border-radius:16px;overflow:hidden;box-shadow:var(--shadow);background:#fff;padding:18px;display:flex;align-items:center;justify-content:center; margin-top:20px;}
+
+/* Áreas de Abrangência */
+.areas-section {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    margin: 40px auto 80px;
+    padding: 60px 20px;
+    max-width: 100%;
+}
+.areas-section h2 {
+    text-align:center;
+    color: var(--brand);
+    font-size:2rem;
+    margin-bottom:40px;
+}
+.cards-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+.area-card {
+    background: #f9fafb;
+    padding: 28px 22px;
+    border-radius: 14px;
+    box-shadow: var(--shadow);
+    text-align: center;
+    color: inherit;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    border: 1px solid #e5e7eb;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+.area-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+.area-card .icon {
+    font-size: 2.5rem;
+    color: var(--icon-color);
+    margin-bottom: 16px;
+}
+.area-card h3 {
+    color: var(--brand);
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+.area-card p {
+    font-size: 1rem;
+    color: #374151;
+    line-height: 1.4;
+    margin-bottom:16px;
+}
+.area-card .card-btn {
+    background: var(--cta-color);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-weight: 600;
+    display:inline-block;
+    transition: background 0.3s ease;
+}
+.area-card .card-btn:hover {
+    background: #081240;
+}
+
+/* Footer */
+footer{
+    background:#f9fafb;
+    padding:40px 20px;
+    text-align:center;
+    border-top:1px solid #e5e7eb;
+}
+footer p{
+    font-size:1rem;
+    color:#374151;
+    margin-bottom:20px;
+}
+footer .social-icons a{
+    margin:0 10px;
+    font-size:1.5rem;
+    color:var(--icon-color);
+    transition: color 0.3s ease;
+}
+footer .social-icons a:hover{
+    color:var(--brand);
+}
+
+/* Responsive */
+@media (max-width:1000px){
+    .hero .inner{flex-direction:column;}
+}
+@media (max-width:640px){
+    nav ul{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="navrow container">
+    <div class="brand">
+      <div class="logo-mark" aria-hidden="true">MR</div>
+      <div>
+        <h1>Marcelo Rodrigues Motta</h1>
+        <div class="small muted">Consultoria | Avaliação | Perícia</div>
+      </div>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Início</a></li>
+        <li><a href="certificacoes.html">Certificações</a></li>
+        <li><a href="formacao.html">Formação Executiva</a></li>
+        <li><a href="faq.html">Dúvidas</a></li>
+        <li><a class="cta-btn" href="contato.html">Solicitar Atendimento</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="inicio" class="hero" aria-label="Seção inicial">
+  <div class="hero-img-wrapper">
+    <img src="6122.png" alt="Imagem hero responsiva">
+    <div class="hero-banner-text">
+      <h1>Avaliação, Perícia e Consultoria Imobiliária.</h1>
+      <p>Resultados que valorizam seu patrimônio.</p>
+    </div>
+    <div class="credito">Designed by Freepik</div>
+  </div>
+
+  <div class="inner container">
+    <div class="hero-left">
+      <div class="kicker">Segurança técnica para decisões patrimoniais inteligentes.</div>
+      <h2>Marcelo Rodrigues da Motta</h2>
+      <p>Sou um Profissional certificado (CRECI | CNAI) atuando com precisão e confiança em avaliações de imóveis, perícias judiciais e consultoria imobiliária.
+      Ofereço laudos técnicos completos e pareceres mercadológicos seguindo as normas ABNT 14.653 e boas práticas para preservar a excelência dos resultados.
+      </p>
+      <div class="hero-ctas">
+        <a class="cta-btn" href="contato.html">Agende sua Avaliação</a>
+        <a class="ghost" href="https://wa.me/5513997161222" target="_blank" rel="noopener">Fale pelo WhatsApp</a>
+      </div>
+    </div>
+
+    <div class="hero-figure" aria-hidden="true">
+      <img src="profile.png" alt="Marcelo Rodrigues Motta — Avaliação Imobiliária" style="border-radius:10px">
+    </div>
+  </div>
+</section>
+
+<!-- Áreas de Abrangência -->
+<section id="abrangencia" class="areas-section">
+  <h2>Áreas de Atuação</h2>
+  <div class="cards-wrapper">
+    <div class="area-card">
+      <div class="icon"><i class="fa-solid fa-house"></i></div>
+      <h3>Intermediações de Negócios Imobiliários</h3>
+      <p>Conduzo negociações com ética e estratégia para garantir segurança e valorização em cada transação imobiliária.</p>
+      <a href="#" class="card-btn">+ Informações</a>
+    </div>
+
+    <div class="area-card">
+      <div class="icon"><i class="fa-solid fa-file-lines"></i></div>
+      <h3>Avaliação Imobiliária</h3>
+      <p>Laudos técnicos e PTAMs elaborados conforme normas ABNT e COFECI, assegurando precisão no valor de mercado do seu patrimônio.</p>
+      <a href="#" class="card-btn">+ Informações</a>
+    </div>
+
+    <div class="area-card">
+      <div class="icon"><i class="fa-solid fa-landmark"></i></div>
+      <h3>Perícia Judicial</h3>
+      <p>Perícias judiciais completas e pareceres especializados para garantir segurança e clareza em processos legais imobiliários.</p>
+      <a href="#" class="card-btn">+ Informações</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <p>Conecte-se comigo nas redes sociais e amplie a sua visão sobre o mercado imobiliário.</p>
+  <div class="social-icons">
+    <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+    <a href="#" target="_blank"><i class="fab fa-whatsapp"></i></a>
+  </div>
+</footer>
+
+</body>
+</html>
